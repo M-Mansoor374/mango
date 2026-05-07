@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dussehri | Mango Company</title>
+  <meta name="description" content="Premium Dussehri mangoes — export quality from Mango Company. Season June to July.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Outfit:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="product.css">
+</head>
+<body class="pdp">
+  <header class="nav-wrap pdp-header" id="mainHeader">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html#home" aria-label="Mango Company home">
+        <img src="assests/Mangoastic Logo.svg" alt="Mango Company logo">
+      </a>
+      <button class="nav__hamburger" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="desktopMenu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="index.html#contact">Contact Us</a></li>
+      </ul>
+      <div class="nav__actions" aria-label="Header actions">
+        <button class="icon-btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><line x1="16" y1="16" x2="21" y2="21"></line></svg>
+        </button>
+        <a class="icon-btn" href="account.html" aria-label="Open account page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.5 20c1.2-3.4 4.1-5 7.5-5s6.3 1.6 7.5 5"></path></svg>
+        </a>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#products">Products</a>
+      <a href="index.html#about">About Us</a>
+      <a href="index.html#contact">Contact Us</a>
+    </div>
+  </header>
+
+  <main class="pdp-main">
+    <div class="pdp-wrap">
+      <div class="pdp-toolbar">
+        <nav class="pdp-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="pdp-breadcrumb__sep" aria-hidden="true">/</span>
+          <a href="index.html#products" class="pdp-inline-logo pdp-inline-logo--crumb" aria-label="Mangoastic — all products">
+            <img src="assests/Mangoastic Logo.svg" alt="" decoding="async">
+          </a>
+          <span class="pdp-breadcrumb__sep" aria-hidden="true">/</span>
+          <span class="pdp-breadcrumb__current">Dussehri</span>
+        </nav>
+      </div>
+
+      <div class="pdp-grid">
+        <div class="pdp-gallery">
+          <div class="pdp-gallery__stage">
+            <span class="pdp-badge pdp-badge--soldout">SOLD OUT</span>
+            <button type="button" class="pdp-zoom" id="pdpZoomOpen" aria-label="Expand image">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 3H5v4H3V1h6v2zm10 0V1h6v6h-2V5h-4V3zM9 21H5v-4H3v6h6v-2zm10 0v2h6v-6h-2v4h-4z"/></svg>
+            </button>
+            <img id="pdpMainImg" class="pdp-gallery__img" src="assests/13.jpg" alt="Dussehri mangoes in market scene" width="900" height="680">
+          </div>
+          <div class="pdp-gallery__thumbs" role="tablist" aria-label="Product photos">
+            <button type="button" class="pdp-thumb is-active" data-src="assests/13.jpg" data-alt="Dussehri mangoes in market scene" aria-label="Photo 1" aria-selected="true">
+              <img src="assests/13.jpg" alt="" width="96" height="96" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="pdp-thumb" data-src="assests/9.jpg" data-alt="Dussehri mangoes on wooden table" aria-label="Photo 2">
+              <img src="assests/9.jpg" alt="" width="96" height="96" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="pdp-thumb" data-src="assests/2.jpg" data-alt="Ripe mangoes and sliced flesh" aria-label="Photo 3">
+              <img src="assests/2.jpg" alt="" width="96" height="96" loading="lazy" decoding="async">
+            </button>
+          </div>
+        </div>
+
+        <div class="pdp-summary">
+          <h1 class="pdp-title">Dussehri</h1>
+          <p class="pdp-price"><span class="pdp-price__amount">Rs1,600.00</span></p>
+          <div class="pdp-desc">
+            <p>Dussehri is a fragrant classic with soft juicy flesh and balanced sweetness. Fruits are selected for color, shape, and ripeness to ensure consistent quality from orchard to customer.</p>
+          </div>
+          <div class="pdp-field">
+            <span class="pdp-field__label">Weight</span>
+            <div class="pdp-pills" role="radiogroup" aria-label="Box weight">
+              <label class="pdp-pill"><input type="radio" name="weight" value="5kg" checked><span>5kg box</span></label>
+              <label class="pdp-pill"><input type="radio" name="weight" value="10kg"><span>10kg box</span></label>
+            </div>
+          </div>
+          <div class="pdp-cart-row">
+            <div class="pdp-qty" aria-label="Quantity">
+              <button type="button" class="pdp-qty__btn" id="pdpQtyMinus" aria-label="Decrease quantity">−</button>
+              <input type="number" class="pdp-qty__input" id="pdpQtyInput" value="1" min="1" max="99">
+              <button type="button" class="pdp-qty__btn" id="pdpQtyPlus" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="pdp-add-cart" disabled aria-disabled="true">Add to cart</button>
+          </div>
+          <ul class="pdp-meta-grid">
+            <li class="pdp-meta-grid__item"><span class="pdp-meta-grid__label">Availability</span><span class="pdp-meta-grid__value">June to July</span></li>
+            <li class="pdp-meta-grid__item"><span class="pdp-meta-grid__label">Average weight</span><span class="pdp-meta-grid__value">170 to 280 gms</span></li>
+            <li class="pdp-meta-grid__item"><span class="pdp-meta-grid__label">Brix</span><span class="pdp-meta-grid__value">18–20</span></li>
+            <li class="pdp-meta-grid__item"><span class="pdp-meta-grid__label">Weight</span><span class="pdp-meta-grid__value">5kg box, 10kg box</span></li>
+          </ul>
+          <dl class="pdp-sku-block">
+            <div class="pdp-sku-block__row"><dt>SKU</dt><dd>Dussehri-061</dd></div>
+            <div class="pdp-sku-block__row"><dt>Category</dt><dd><a href="index.html#products" class="pdp-inline-logo pdp-inline-logo--sku" aria-label="Mango Company — products"><img src="assests/Mangoastic Logo.svg" alt="" width="140" height="46" decoding="async"></a></dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <section class="pdp-tabs" aria-labelledby="pdpTabsHeading">
+        <h2 id="pdpTabsHeading" class="visually-hidden">Product information</h2>
+        <div class="pdp-tabs__list" role="tablist">
+          <button type="button" class="pdp-tabs__btn is-active" role="tab" aria-selected="true" id="tab-desc" aria-controls="panel-desc">Description</button>
+          <button type="button" class="pdp-tabs__btn" role="tab" aria-selected="false" id="tab-rev" aria-controls="panel-rev">Reviews (0)</button>
+          <button type="button" class="pdp-tabs__btn" role="tab" aria-selected="false" id="tab-ship" aria-controls="panel-ship">Shipping &amp; delivery</button>
+        </div>
+        <div class="pdp-tabs__panels">
+          <div class="pdp-tabs__panel is-active" role="tabpanel" id="panel-desc" aria-labelledby="tab-desc"><p>Dussehri is ideal for dessert platters, fresh juice, and seasonal gifting. Our packaging follows ventilated export standards to preserve quality and freshness in transit.</p></div>
+          <div class="pdp-tabs__panel" role="tabpanel" id="panel-rev" aria-labelledby="tab-rev" hidden><p class="pdp-tabs__empty">No reviews yet.</p></div>
+          <div class="pdp-tabs__panel" role="tabpanel" id="panel-ship" aria-labelledby="tab-ship" hidden><p>Domestic deliveries dispatch in 2–4 business days during active season. Export shipments are coordinated through cold-chain booking and destination schedule confirmation.</p></div>
+        </div>
+      </section>
+
+      <section class="pdp-related" aria-labelledby="pdpRelatedHeading">
+        <h2 id="pdpRelatedHeading" class="pdp-related__title">Related products</h2>
+        <div class="pdp-related__grid">
+          <article class="pdp-related-card">
+            <a class="pdp-related-card__media" href="product-anwar-ratol.html">
+              <span class="pdp-related-card__badge">Sold out</span>
+              <img src="assests/10.jpg" alt="Anwar Ratol mangoes on tree" width="360" height="260" loading="lazy" decoding="async">
+            </a>
+            <div class="pdp-related-card__meta">
+              <h3><a href="product-anwar-ratol.html">Anwar Ratol</a></h3>
+              <p class="pdp-related-card__cat"><a href="index.html#products" class="pdp-inline-logo pdp-inline-logo--related" aria-label="Mango Company"><img src="assests/Mangoastic Logo.svg" alt="" width="120" height="40" loading="lazy" decoding="async"></a></p>
+              <p class="pdp-related-card__price">Rs2,100.00 - Rs4,000.00</p>
+            </div>
+          </article>
+          <article class="pdp-related-card">
+            <a class="pdp-related-card__media" href="product-chaunsa-azeem.html">
+              <span class="pdp-related-card__badge">Sold out</span>
+              <img src="assests/16.jpg" alt="Chaunsa Azeem mangoes product shot" width="360" height="260" loading="lazy" decoding="async">
+            </a>
+            <div class="pdp-related-card__meta">
+              <h3><a href="product-chaunsa-azeem.html">Chaunsa - Azeem / Rattewala</a></h3>
+              <p class="pdp-related-card__cat"><a href="index.html#products" class="pdp-inline-logo pdp-inline-logo--related" aria-label="Mango Company"><img src="assests/Mangoastic Logo.svg" alt="" width="120" height="40" loading="lazy" decoding="async"></a></p>
+              <p class="pdp-related-card__price">Rs2,100.00 - Rs4,000.00</p>
+            </div>
+          </article>
+          <article class="pdp-related-card">
+            <a class="pdp-related-card__media" href="product-chaunsa-white.html">
+              <img src="assests/11.jpg" alt="Chaunsa White mangoes in orchard basket" width="360" height="260" loading="lazy" decoding="async">
+            </a>
+            <div class="pdp-related-card__meta">
+              <h3><a href="product-chaunsa-white.html">Chaunsa - White / Nawabpuri</a></h3>
+              <p class="pdp-related-card__cat"><a href="index.html#products" class="pdp-inline-logo pdp-inline-logo--related" aria-label="Mango Company"><img src="assests/Mangoastic Logo.svg" alt="" width="120" height="40" loading="lazy" decoding="async"></a></p>
+              <p class="pdp-related-card__price">Rs2,000.00 - Rs5,000.00</p>
+            </div>
+          </article>
+          <article class="pdp-related-card">
+            <a class="pdp-related-card__media" href="product-sindhri.html">
+              <span class="pdp-related-card__badge">Sold out</span>
+              <img src="assests/12.jpg" alt="Sindhri mangoes picnic setup" width="360" height="260" loading="lazy" decoding="async">
+            </a>
+            <div class="pdp-related-card__meta">
+              <h3><a href="product-sindhri.html">Sindhri Mangoes</a></h3>
+              <p class="pdp-related-card__cat"><a href="index.html#products" class="pdp-inline-logo pdp-inline-logo--related" aria-label="Mango Company"><img src="assests/Mangoastic Logo.svg" alt="" width="120" height="40" loading="lazy" decoding="async"></a></p>
+              <p class="pdp-related-card__price">Rs1,900.00 - Rs4,500.00</p>
+            </div>
+          </article>
+        </div>
+        <div class="pdp-related__dots" aria-hidden="true"><span class="is-active"></span><span></span></div>
+      </section>
+    </div>
+  </main>
+
+  <div class="pdp-lightbox" id="pdpLightbox" aria-hidden="true">
+    <button type="button" class="pdp-lightbox__backdrop" id="pdpZoomClose" aria-label="Close"></button>
+    <div class="pdp-lightbox__frame" role="dialog" aria-label="Product image">
+      <button type="button" class="pdp-lightbox__close" id="pdpZoomCloseBtn" aria-label="Close">&times;</button>
+      <img id="pdpLightboxImg" src="assests/13.jpg" alt="">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      var main = document.getElementById("pdpMainImg");
+      var thumbs = document.querySelectorAll(".pdp-thumb");
+      thumbs.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          thumbs.forEach(function (b) { b.classList.remove("is-active"); b.setAttribute("aria-selected", "false"); });
+          btn.classList.add("is-active");
+          btn.setAttribute("aria-selected", "true");
+          main.src = btn.dataset.src;
+          main.alt = btn.dataset.alt || "";
+        });
+      });
+      var qty = document.getElementById("pdpQtyInput");
+      document.getElementById("pdpQtyMinus").addEventListener("click", function () { qty.value = Math.max(1, parseInt(qty.value, 10) - 1); });
+      document.getElementById("pdpQtyPlus").addEventListener("click", function () { qty.value = Math.min(99, parseInt(qty.value, 10) + 1); });
+      var tabBtns = document.querySelectorAll(".pdp-tabs__btn");
+      var panels = document.querySelectorAll(".pdp-tabs__panel");
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var target = document.getElementById(btn.getAttribute("aria-controls"));
+          if (!target) return;
+          tabBtns.forEach(function (b) { b.classList.remove("is-active"); b.setAttribute("aria-selected", "false"); });
+          panels.forEach(function (p) { p.classList.remove("is-active"); p.hidden = true; });
+          btn.classList.add("is-active");
+          btn.setAttribute("aria-selected", "true");
+          target.classList.add("is-active");
+          target.hidden = false;
+        });
+      });
+      var lb = document.getElementById("pdpLightbox");
+      var lbImg = document.getElementById("pdpLightboxImg");
+      function openLb() { lbImg.src = main.src; lbImg.alt = main.alt; lb.classList.add("is-open"); lb.setAttribute("aria-hidden", "false"); document.body.style.overflow = "hidden"; }
+      function closeLb() { lb.classList.remove("is-open"); lb.setAttribute("aria-hidden", "true"); document.body.style.overflow = ""; }
+      document.getElementById("pdpZoomOpen").addEventListener("click", openLb);
+      document.getElementById("pdpZoomClose").addEventListener("click", closeLb);
+      document.getElementById("pdpZoomCloseBtn").addEventListener("click", closeLb);
+    })();
+  </script>
+</body>
+</html>

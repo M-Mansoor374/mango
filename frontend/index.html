@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mango Company | Export Quality Mangoes</title>
+  <meta
+    name="description"
+    content="Mango Company delivers export quality mangoes with premium sourcing, freshness, and reliable global distribution."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated background particles -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Hero section -->
+  <section class="hero" id="home">
+    <div class="hero__texture" aria-hidden="true"></div>
+    <div class="hero__background-glow" aria-hidden="true"></div>
+
+    <!-- Sticky navigation -->
+    <header class="nav-wrap" id="mainHeader">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="logo" href="#home" aria-label="Mango Company home">
+          <img src="assests/Mangoastic Logo.svg" alt="Mango Company logo">
+        </a>
+
+        <button
+          class="nav__hamburger"
+          id="menuToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav__links" id="desktopMenu">
+          <li><a href="#home">Home</a></li>
+          <li class="nav__item nav__item--dropdown">
+            <a href="#products" class="nav__dropdown-trigger">Products</a>
+            <div class="nav__dropdown" role="menu" aria-label="Mango varieties">
+              <ul class="nav__dropdown-menu">
+                <li role="none">
+                  <a href="product-anwar-ratol.html" class="nav__dropdown-link" role="menuitem">
+                    <span class="nav__dropdown-thumb" aria-hidden="true">
+                      <img
+                        src="assests/10.jpg"
+                        alt=""
+                        width="52"
+                        height="52"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </span>
+                    <span class="nav__dropdown-label">Anwar Ratol</span>
+                  </a>
+                </li>
+                <li role="none">
+                  <a href="product-chaunsa-azeem.html" class="nav__dropdown-link" role="menuitem">
+                    <span class="nav__dropdown-thumb" aria-hidden="true">
+                      <img
+                        src="assests/11.jpg"
+                        alt=""
+                        width="52"
+                        height="52"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </span>
+                    <span class="nav__dropdown-label">Chaunsa – Azeem / Rattewala</span>
+                  </a>
+                </li>
+                <li role="none">
+                  <a href="product-chaunsa-white.html" class="nav__dropdown-link" role="menuitem">
+                    <span class="nav__dropdown-thumb" aria-hidden="true">
+                      <img
+                        src="assests/12.jpg"
+                        alt=""
+                        width="52"
+                        height="52"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </span>
+                    <span class="nav__dropdown-label">Chaunsa – White / Nawabpuri</span>
+                  </a>
+                </li>
+                <li role="none">
+                  <a href="product-chaunsa-sb.html" class="nav__dropdown-link" role="menuitem">
+                    <span class="nav__dropdown-thumb" aria-hidden="true">
+                      <img
+                        src="assests/13.jpg"
+                        alt=""
+                        width="52"
+                        height="52"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </span>
+                    <span class="nav__dropdown-label">Chaunsa – SB / Mausami</span>
+                  </a>
+                </li>
+                <li role="none">
+                  <a href="product-sindhri.html" class="nav__dropdown-link" role="menuitem">
+                    <span class="nav__dropdown-thumb" aria-hidden="true">
+                      <img
+                        src="assests/15.jpg"
+                        alt=""
+                        width="52"
+                        height="52"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </span>
+                    <span class="nav__dropdown-label">Sindhri Mangoes</span>
+                  </a>
+                </li>
+                <li role="none">
+                  <a href="product-dussehri.html" class="nav__dropdown-link" role="menuitem">
+                    <span class="nav__dropdown-thumb" aria-hidden="true">
+                      <img
+                        src="assests/16.jpg"
+                        alt=""
+                        width="52"
+                        height="52"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </span>
+                    <span class="nav__dropdown-label">Dussehri</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+
+        <div class="nav__actions" aria-label="Header actions">
+          <button class="icon-btn" type="button" aria-label="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <line x1="16" y1="16" x2="21" y2="21"></line>
+            </svg>
+          </button>
+          <a class="icon-btn" href="account.html" aria-label="Open account page">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="3.5"></circle>
+              <path d="M4.5 20c1.2-3.4 4.1-5 7.5-5s6.3 1.6 7.5 5"></path>
+            </svg>
+          </a>
+        </div>
+      </nav>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+        <div class="mobile-menu__actions">
+          <button class="mobile-menu__action-btn" type="button" aria-label="Search">Search</button>
+          <a class="mobile-menu__action-link" href="account.html">Login / Sign Up</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="hero__content" data-parallax-layer="0.12">
+      <div class="container hero__center">
+        <h1 class="hero__headline">
+          <span>King's</span>
+          <span>Harvest</span>
+          <span>Chaunsa</span>
+        </h1>
+        <a class="hero__order-btn" href="#contact">Order now</a>
+      </div>
+    </div>
+
+    <a href="#target-market" class="scroll-indicator" aria-label="Scroll to target market">
+      <span class="scroll-indicator__mouse"></span>
+    </a>
+  </section>
+
+  <main class="home-main" id="main">
+    <section
+      class="target-market page-section"
+      id="target-market"
+      aria-labelledby="target-market-heading"
+    >
+      <div class="container">
+        <h2 class="target-market__heading reveal-up" id="target-market-heading">
+          Our target market
+        </h2>
+      </div>
+      <div class="target-market__band">
+        <div class="target-market__grid">
+          <article class="target-market__card reveal-up">
+            <div class="target-market__top">
+              <span class="target-market__num" aria-hidden="true">01</span>
+              <h3 class="target-market__title">FreshCart</h3>
+            </div>
+            <a class="target-market__btn" href="#products" data-market="freshcart">Read more</a>
+          </article>
+          <article class="target-market__card reveal-up">
+            <div class="target-market__top">
+              <span class="target-market__num" aria-hidden="true">02</span>
+              <h3 class="target-market__title">GiftCore</h3>
+            </div>
+            <a class="target-market__btn" href="#products" data-market="giftcore">Read more</a>
+          </article>
+          <article class="target-market__card reveal-up">
+            <div class="target-market__top">
+              <span class="target-market__num" aria-hidden="true">03</span>
+              <h3 class="target-market__title">Processing<br>industry</h3>
+            </div>
+            <a class="target-market__btn" href="#products" data-market="processing">Read more</a>
+          </article>
+          <article class="target-market__card reveal-up">
+            <div class="target-market__top">
+              <span class="target-market__num" aria-hidden="true">04</span>
+              <h3 class="target-market__title">
+                Celebrate<br>special moments
+              </h3>
+            </div>
+            <a class="target-market__btn" href="#contact" data-market="celebrate">Read more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="digital-platform page-section" id="products" aria-labelledby="digital-platform-heading">
+      <div class="container digital-platform__card reveal-up">
+        <div class="digital-platform__media">
+          <div class="digital-platform__video-slot">
+            <video
+              id="digitalPlatformVideo"
+              class="digital-platform__video"
+              poster="assests/14.jpg"
+              playsinline
+              preload="metadata"
+            >
+              <source src="assests/14576145_3840_2160_30fps.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+          </div>
+          <button type="button" class="digital-platform__play" aria-label="Play video in fullscreen overlay">
+            <span class="digital-platform__play-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="digital-platform__content">
+          <p class="digital-platform__badge">Royal Multani</p>
+          <h2 id="digital-platform-heading" class="digital-platform__title">Digital Platform</h2>
+          <div class="digital-platform__divider" aria-hidden="true">
+            <span class="digital-platform__divider-line"></span>
+            <svg class="digital-platform__leaf" viewBox="0 0 48 48" width="36" height="36" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M38 28c-8 2-17-1-23-8-6-8-7-18-4-26 10 3 18 10 22 19 4 10 5 21 5 21v.05zM14 36c6-8 16-11 26-9-3 7-10 13-18 15-8 3-17 1-23-4l1-4c4 2 9 3 14 2z"
+              />
+            </svg>
+            <span class="digital-platform__divider-line"></span>
+          </div>
+          <p class="digital-platform__text">
+            Explore our digital trading platform, which includes B2B e-commerce, websites, social media,
+            online ads, virtual events, and a user-friendly app. This helps us reach a broader audience and
+            grow our brand. Discover our platform&apos;s features and join us today!
+          </p>
+          <div class="digital-platform__actions">
+            <a class="digital-platform__btn digital-platform__btn--primary" href="#contact">Shop now</a>
+            <a class="digital-platform__btn digital-platform__btn--outline" href="#target-market">View more</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="best-seller page-section" aria-labelledby="best-seller-heading">
+      <div class="container">
+        <div class="best-seller__header reveal-up">
+          <p class="best-seller__badge">Mangoastic</p>
+          <h2 id="best-seller-heading" class="best-seller__title">Best Seller Product</h2>
+          <p class="best-seller__text">
+            Dummy collection cards for homepage preview. Customers can pick a mango variety and place an
+            order instantly.
+          </p>
+        </div>
+
+        <div class="best-seller__grid">
+          <article class="best-seller__card reveal-up">
+            <div class="best-seller__media">
+              <img src="assests/10.jpg" alt="Anwar Ratol mango" loading="lazy" decoding="async">
+            </div>
+            <div class="best-seller__body">
+              <h3 class="best-seller__name">Anwar Ratol</h3>
+              <p class="best-seller__meta">Royal Multani</p>
+              <p class="best-seller__price">Rs 2,100 - Rs 4,000</p>
+              <button type="button" class="best-seller__order" data-open-contact-modal>Order now</button>
+            </div>
+          </article>
+
+          <article class="best-seller__card reveal-up">
+            <div class="best-seller__media">
+              <img src="assests/11.jpg" alt="Chaunsa Azeem mango" loading="lazy" decoding="async">
+            </div>
+            <div class="best-seller__body">
+              <h3 class="best-seller__name">Chaunsa Azeem</h3>
+              <p class="best-seller__meta">Royal Multani</p>
+              <p class="best-seller__price">Rs 2,100 - Rs 4,000</p>
+              <button type="button" class="best-seller__order" data-open-contact-modal>Order now</button>
+            </div>
+          </article>
+
+          <article class="best-seller__card reveal-up">
+            <div class="best-seller__media">
+              <img src="assests/13.jpg" alt="Chaunsa SB mango" loading="lazy" decoding="async">
+            </div>
+            <div class="best-seller__body">
+              <h3 class="best-seller__name">Chaunsa SB</h3>
+              <p class="best-seller__meta">Royal Multani</p>
+              <p class="best-seller__price">Rs 1,600</p>
+              <button type="button" class="best-seller__order" data-open-contact-modal>Order now</button>
+            </div>
+          </article>
+
+          <article class="best-seller__card reveal-up">
+            <div class="best-seller__media">
+              <img src="assests/12.jpg" alt="Chaunsa White mango" loading="lazy" decoding="async">
+            </div>
+            <div class="best-seller__body">
+              <h3 class="best-seller__name">Chaunsa White</h3>
+              <p class="best-seller__meta">Royal Multani</p>
+              <p class="best-seller__price">Rs 1,900</p>
+              <button type="button" class="best-seller__order" data-open-contact-modal>Order now</button>
+            </div>
+          </article>
+
+          <article class="best-seller__card reveal-up">
+            <div class="best-seller__media">
+              <img src="assests/16.jpg" alt="Dussehri mango" loading="lazy" decoding="async">
+            </div>
+            <div class="best-seller__body">
+              <h3 class="best-seller__name">Dussehri</h3>
+              <p class="best-seller__meta">Royal Multani</p>
+              <p class="best-seller__price">Rs 1,850</p>
+              <button type="button" class="best-seller__order" data-open-contact-modal>Order now</button>
+            </div>
+          </article>
+
+          <article class="best-seller__card reveal-up">
+            <div class="best-seller__media">
+              <img src="assests/15.jpg" alt="Sindhri mango" loading="lazy" decoding="async">
+            </div>
+            <div class="best-seller__body">
+              <h3 class="best-seller__name">Sindhri</h3>
+              <p class="best-seller__meta">Royal Multani</p>
+              <p class="best-seller__price">Rs 2,000</p>
+              <button type="button" class="best-seller__order" data-open-contact-modal>Order now</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-showcase page-section page-section--light" id="about" aria-labelledby="about-heading">
+      <div class="about-showcase__hero">
+        <div class="container about-showcase__hero-inner reveal-up">
+          <h2 class="about-showcase__title" id="about-heading">About Mangoes</h2>
+          <p class="about-showcase__crumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span>About Mangoes</span></p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="about-showcase__content reveal-up">
+          <div class="about-showcase__column">
+            <article class="about-showcase__block">
+              <h3>Hot Water Treatment Plant:</h3>
+              <p>
+                Mangoes are treated with hot water at 45&#176;C for a specific period of time to protect them from
+                fruit flies and bacteria, which is required for exports to Europe, South Korea, China, and other
+                countries.
+              </p>
+              <p>
+                Our experienced team ensures strict quality control, accurate treatment, and careful sorting to
+                maintain food safety. We are committed to constant improvement and collaborate with global experts and
+                universities for research and development, offering internships to build professional skills.
+              </p>
+            </article>
+            <article class="about-showcase__block">
+              <h3>Quality Assurance:</h3>
+              <p>
+                At <strong>Royal Multani</strong>, quality is our top priority. Each mango is meticulously selected
+                and inspected to meet our rigorous standards. We assess every fruit for size, ripeness, and flavor to
+                guarantee a superior taste experience. From harvesting to packaging, our quality control processes are
+                thorough, adhering to international standards to ensure excellence at every stage.
+              </p>
+            </article>
+            <article class="about-showcase__block">
+              <h3>Sustainable Farming Practices:</h3>
+              <p>
+                We are committed to eco-friendly farming and environmental stewardship. Our mangoes are cultivated
+                using sustainable practices that emphasize water conservation, soil health, and biodiversity. We
+                ensure that our mangoes are not only delicious but also produced with a strong dedication to
+                protecting the planet.
+              </p>
+            </article>
+            <article class="about-showcase__block">
+              <h3>Packaging &amp; Presentation:</h3>
+              <p>
+                We use advanced methods to keep mangoes fresh. Our options include custom and eco-friendly boxes. You
+                can personalize your packaging to suit gifting, retail, or wholesale needs while preserving aroma,
+                color, and taste during transit.
+              </p>
+            </article>
+          </div>
+          <div class="about-showcase__column">
+            <article class="about-showcase__block">
+              <h3>Mango Nutrition:</h3>
+              <p>
+                Mangoes are packed with dietary fiber, vitamins, and minerals for overall health.
+              </p>
+              <ul class="about-showcase__list">
+                <li><strong>Vitamins:</strong> High in Vitamins A, C, and E.</li>
+                <li><strong>Antioxidants:</strong> Contains polyphenols and flavonoids.</li>
+                <li><strong>Minerals:</strong> Provides potassium, magnesium, and copper.</li>
+                <li><strong>Phytonutrients:</strong> Includes carotenoids and phenolic compounds.</li>
+                <li><strong>Dietary Fiber:</strong> Aids digestion and supports weight management.</li>
+              </ul>
+            </article>
+            <article class="about-showcase__block">
+              <h3>Delivery: From Orchard to Your Doorstep:</h3>
+              <p>
+                At <strong>Royal Multani</strong>, we carefully select the finest Multani mangoes and deliver them
+                straight to you. Our dedication to quality guarantees that every mango you receive represents the
+                peak of mango perfection. Our extensive network ensures prompt delivery to locations worldwide.
+                Wholesalers, retailers, and distributors can rely on us for the freshest mangoes. Our dependable and
+                timely service has earned the trust of clients across the nation.
+              </p>
+            </article>
+            <article class="about-showcase__block">
+              <h3>Package Handling:</h3>
+              <ul class="about-showcase__list">
+                <li>Check the ripening date on your package.</li>
+                <li>Store the box at room temperature until the indicated ripening date.</li>
+                <li>Keep fruit away from direct sunlight and humidity.</li>
+                <li>Handle gently to avoid pressure bruising.</li>
+                <li>Contact our team immediately if a package appears damaged.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        <section class="about-stats-card reveal-up" aria-label="Company highlights">
+          <div class="about-stats-card__overlay"></div>
+          <div class="about-stats-card__grid">
+            <div class="about-stats-card__copy">
+              <p class="about-stats-card__tag">Experience</p>
+              <h3>We work through every aspect at the planning</h3>
+              <p class="about-stats-card__small">We listen you, we involve.</p>
+            </div>
+            <div class="about-stats-card__metrics">
+              <article class="about-stats-card__metric">
+                <span class="about-stats-card__num" data-counter-target="2026">0</span>
+                <span class="about-stats-card__label">Founding Year</span>
+              </article>
+              <article class="about-stats-card__metric">
+                <span class="about-stats-card__num" data-counter-target="2001">0</span>
+                <span class="about-stats-card__label">Happy Customers</span>
+              </article>
+              <article class="about-stats-card__metric">
+                <span class="about-stats-card__num" data-counter-target="125">0</span>
+                <span class="about-stats-card__label">Farmers Work With Us</span>
+              </article>
+              <article class="about-stats-card__metric">
+                <span class="about-stats-card__num" data-counter-target="5">0</span>
+                <span class="about-stats-card__label">Offices</span>
+              </article>
+              <article class="about-stats-card__metric">
+                <span class="about-stats-card__num" data-counter-target="21">0</span>
+                <span class="about-stats-card__label">Team Members</span>
+              </article>
+              <article class="about-stats-card__metric">
+                <span class="about-stats-card__num" data-counter-target="6">0</span>
+                <span class="about-stats-card__label">Products We Sale</span>
+              </article>
+            </div>
+          </div>
+        </section>
+        <div class="about-market reveal-up" aria-labelledby="about-market-heading">
+          <p class="about-market__kicker">Gold Standard Mangoes</p>
+          <h3 class="about-market__heading" id="about-market-heading">Premium Markets Worldwide</h3>
+          <div class="about-market__divider" aria-hidden="true">
+            <span class="about-market__line"></span>
+            <svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M37.6 28.2c-8 1.5-16.2-1.4-21.6-8.1-5.4-6.8-6.2-15.2-3.5-22.6 8.6 2.8 15.6 9.2 19.3 17.3 3.7 8.9 5.8 18.9 5.8 18.9zM13.7 36.2c5.3-7 14.5-10.1 24-8.6-2.8 6.2-8.5 11.4-15.3 14-7.1 2.8-15.1 1.8-20.9-2.8l1.2-3.5c3.4 1.6 7.2 2.3 11 0.9z"
+              />
+            </svg>
+            <span class="about-market__line"></span>
+          </div>
+          <div class="about-market__grid">
+            <article class="about-market__card">
+              <span class="about-market__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 5h8v6H3zM13 5h8v14h-8zM3 13h8v6H3z"></path>
+                </svg>
+              </span>
+              <h4>Supermarkets &amp; Retail Chains</h4>
+              <p>
+                Mangoastic proudly supplies premium export-quality mangoes to supermarkets, grocery chains, and retail stores worldwide.
+                Our carefully graded mangoes, attractive packaging, and consistent freshness help retailers deliver a luxurious fruit
+                experience that customers remember and trust. Partner with us to elevate your produce section with world-class quality and
+                exceptional taste.
+              </p>
+            </article>
+            <article class="about-market__card">
+              <span class="about-market__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M20 7h-3.2a3 3 0 0 0 .2-1c0-1.7-1.3-3-3-3-1.4 0-2.6.9-3 2.2C10.6 3.9 9.4 3 8 3 6.3 3 5 4.3 5 6c0 .4.1.7.2 1H2v4h1v10h18V11h1V7zM8 5c.6 0 1 .4 1 1 0 .7-.9 1.5-2 2-.7-.5-1-1-1-2 0-.6.4-1 1-1zm6 0c.6 0 1 .4 1 1 0 1-.3 1.5-1 2-1.1-.5-2-1.3-2-2 0-.6.4-1 1-1zM5 11h6v8H5zm8 8v-8h6v8z"></path>
+                </svg>
+              </span>
+              <h4>Corporate &amp; Luxury Gifting</h4>
+              <p>
+                Turn every occasion into a premium experience with Mangoastic&apos;s elegant mango gift collections. We provide customized
+                packaging solutions for corporate gifting, business events, employee appreciation, and festive celebrations. From branded
+                boxes to personalized presentation, our mangoes leave a lasting impression of quality, sophistication, and care.
+              </p>
+            </article>
+            <article class="about-market__card">
+              <span class="about-market__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 3h10v2H5v14h14v-8h2v10H3z"></path>
+                  <path d="M14 3h7v7h-2V6.4l-7.3 7.3-1.4-1.4L17.6 5H14z"></path>
+                </svg>
+              </span>
+              <h4>Food Processing &amp; Hospitality Industry</h4>
+              <p>
+                Mangoastic serves juice manufacturers, dessert brands, restaurants, hotels, and food processing industries with high-quality
+                mangoes selected for flavor, texture, and consistency. Our reliable supply chain and strict quality standards make us the
+                trusted choice for businesses seeking premium mango ingredients throughout the season.
+              </p>
+            </article>
+            <article class="about-market__card">
+              <span class="about-market__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12.8 2c-2.7 1.2-4.5 3.9-4.5 6.9 0 2.3 1 4.1 2.7 5.4-.7 2.2-2.2 4.2-5.1 5.7 4.6 0 7.1-2.1 8.4-4.8l4.2-8.6c.3-.7 1-1.1 1.8-1.1h1.7V3.6h-1.7c-2.1 0-4 .9-5.2 2.5L13.8 8c-.5-1.2-.6-2.3-.6-3.3 0-1 .1-1.9.4-2.7H12.8z"></path>
+                </svg>
+              </span>
+              <h4>Weddings, Events &amp; Special Celebrations</h4>
+              <p>
+                Celebrate life&apos;s sweetest moments with the rich taste of Mangoastic mangoes. Whether it&apos;s weddings, family gatherings,
+                Eid celebrations, birthdays, or special events, our beautifully packed mangoes add freshness, elegance, and unforgettable
+                flavor to every occasion. Create memorable experiences with nature&apos;s finest gift.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-cta page-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-cta__layout">
+        <div class="contact-cta__panel reveal-up">
+          <div class="contact-cta__divider" aria-hidden="true"></div>
+          <div class="contact-cta__content">
+            <p class="contact-cta__eyebrow">Mangoastic</p>
+            <h2 id="contact-heading" class="contact-cta__title">Have a Question?</h2>
+            <p class="contact-cta__lead">
+              In a professional context it often happens that private or corporate clients need a
+              clear line to our team—we reply promptly with the information you need.
+            </p>
+            <button type="button" class="contact-cta__btn" id="openContactModal">
+              Write a message
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="video-lightbox" id="videoLightbox" aria-hidden="true">
+    <div class="video-lightbox__backdrop" data-video-lightbox-close></div>
+    <div class="video-lightbox__shell" role="dialog" aria-modal="true" aria-label="Video">
+      <button type="button" class="video-lightbox__close" id="videoLightboxClose" aria-label="Close video">
+        &times;
+      </button>
+      <div class="video-lightbox__stage" id="videoLightboxStage"></div>
+    </div>
+  </div>
+
+  <div class="contact-modal" id="contactModal" aria-hidden="true">
+    <div class="contact-modal__backdrop" data-contact-modal-close></div>
+    <div
+      class="contact-modal__dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="contactModalFormHeading"
+      aria-describedby="contactModalAsideBlurb"
+    >
+      <button type="button" class="contact-modal__close" id="contactModalClose" aria-label="Close">
+        &times;
+      </button>
+      <div class="contact-modal__grid">
+        <div class="contact-modal__form-panel">
+          <h2 id="contactModalFormHeading" class="contact-modal__form-title">Send us a message</h2>
+          <form class="contact-modal__form" id="contactModalForm" novalidate>
+            <div class="contact-modal__form-row">
+              <div class="contact-modal__field">
+                <label for="contactModalName">Your Name</label>
+                <input id="contactModalName" name="name" type="text" autocomplete="name">
+                <p class="contact-modal__field-error" id="contactModalNameErr" hidden>The field is required.</p>
+              </div>
+              <div class="contact-modal__field">
+                <label for="contactModalEmail">Your Email</label>
+                <input id="contactModalEmail" name="email" type="email" autocomplete="email">
+                <p class="contact-modal__field-error" id="contactModalEmailErr" hidden>The field is required.</p>
+              </div>
+            </div>
+            <div class="contact-modal__form-row">
+              <div class="contact-modal__field">
+                <label for="contactModalPhone">Phone Number</label>
+                <input id="contactModalPhone" name="phone" type="tel" autocomplete="tel">
+              </div>
+              <div class="contact-modal__field">
+                <label for="contactModalCompany">Company</label>
+                <input id="contactModalCompany" name="company" type="text" autocomplete="organization">
+              </div>
+            </div>
+            <div class="contact-modal__field contact-modal__field--wide">
+              <label for="contactModalMessage">Your Message</label>
+              <textarea id="contactModalMessage" name="message" rows="5"></textarea>
+              <p class="contact-modal__field-error" id="contactModalMessageErr" hidden>The field is required.</p>
+            </div>
+            <button type="submit" class="contact-modal__submit">Ask a question</button>
+          </form>
+        </div>
+        <aside class="contact-modal__aside">
+          <h2 id="contactModalAsideHeading" class="contact-modal__aside-title">Contact information</h2>
+          <ul class="contact-modal__aside-details">
+            <li>
+              <span class="contact-modal__aside-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              </span>
+              <span>32 plaza NFC-1 commercial area Lahore, Pakistan</span>
+            </li>
+            <li>
+              <span class="contact-modal__aside-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </span>
+              <span><a href="mailto:sales@royalmultani.pk">sales@royalmultani.pk</a></span>
+            </li>
+            <li>
+              <span class="contact-modal__aside-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M6.6 10.8c1.8 3.6 5 6.8 8.6 8.6l2.9-2.9c.4-.4 1-.6 1.5-.4 1 .3 2.1.5 3.3.5a1.5 1.5 0 0 1 1.5 1.5V21c0 .8-.7 1.5-1.5 1.5C9.9 22.5 1.5 14.1 1.5 3 1.5 2.2 2.2 1.5 3 1.5h4a1.5 1.5 0 0 1 1.5 1.5c0 1.2.2 2.3.5 3.3.2.5 0 1.1-.4 1.5l-3 3z"/></svg>
+              </span>
+              <span><a href="tel:+923373333111">0337-3333-111</a></span>
+            </li>
+          </ul>
+          <p id="contactModalAsideBlurb" class="contact-modal__aside-text">
+            Royal Multani, your premier destination for Pakistan&apos;s finest mangoes. As a leading name in the industry,
+            we take pride in offering premium mangoes from our Multan orchards, including celebrated varieties such as Sindhri,
+            Chaunsa, Anwar Ratol, and Dussehri.
+          </p>
+          <ul class="contact-modal__aside-social" aria-label="Social links">
+            <li>
+              <a class="contact-modal__soc contact-modal__soc--fb" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.988H7.078v-2.874h3.36V9.797c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 2.874h-2.796v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contact-modal__soc contact-modal__soc--x" href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M14.6 10.5 21 3h-1.5l-5.6 6.5L9.5 3H4l6.7 9.8L4 21h1.5l5.9-6.9 4.7 6.9H21l-6.4-10.5zm-2 2.3-.7-1-5.6-8h2.4l4.5 6.4.7 1 5.9 8.5h-2.4l-4.8-6.9z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contact-modal__soc contact-modal__soc--pin" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12c0 4.84 3.44 8.87 8 9.8-.11-.9-.2-2.28.04-3.26.22-.95 1.42-6.51 1.42-6.51s-.36-.72-.36-1.79c0-1.67.97-2.92 2.17-2.92 1.02 0 1.52.77 1.52 1.69 0 1.03-.66 2.57-.99 4-.28 1.19.6 2.16 1.78 2.16 2.13 0 3.77-2.25 3.77-5.49 0-2.87-2.06-4.89-5.01-4.89-3.41 0-5.41 2.56-5.41 5.21 0 1.03.4 2.13.89 2.73.1.12.11.22.08.34-.09.38-.29 1.19-.33 1.36-.05.22-.17.27-.39.16-1.47-.69-2.39-2.84-2.39-4.58 0-3.73 2.71-7.15 7.81-7.15 4.1 0 7.29 2.92 7.29 6.82 0 4.07-2.56 7.35-6.13 7.35-1.19 0-2.31-.62-2.69-1.35l-.73 2.79c-.26 1-.96 2.25-1.43 3.02 1.08.33 2.22.51 3.41.51 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contact-modal__soc contact-modal__soc--in" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M6.5 6.5h3V21h-3V6.5zM8 4.7c-1 0-1.8-.8-1.8-1.8S7 1.2 8 1.2s1.8.8 1.8 1.8S9 4.7 8 4.7zm6.7 6.7v9.6h3v-9c0-2.4 1.6-3.5 3.6-3.5 2 0 3 1.4 3 3.5v9H21v-9.7c0-3.9-2.1-5.7-4.9-5.7-2.3 0-3.6 1.2-4.2 2.2h-.1V6.5h-3v14.8z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contact-modal__soc contact-modal__soc--wa" href="https://wa.me/923373333111" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contact-modal__soc contact-modal__soc--vi" href="https://vimeo.com/" target="_blank" rel="noopener noreferrer" aria-label="Vimeo">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M23.977 6.416c-.105 2.485-1.847 5.894-5.229 10.227-3.497 4.474-6.458 6.708-8.887 6.708-1.497 0-2.763-1.381-3.797-4.148-.694-2.548-1.387-5.097-2.082-7.647-.771-2.766-1.602-4.148-2.494-4.148-.193 0-.868.408-2.026 1.222L0 6.417c2.082-1.823 4.131-3.654 6.151-5.487 2.763-2.076 4.837-3.169 6.229-3.279 3.279-.277 5.297 1.934 6.056 6.628.413 2.627.983 5.387 1.712 8.279 1.712 3.904 3.392 5.854 5.047 5.854 1.431 0 3.597-1.351 6.493-4.063 3.068-2.867 4.627-5.146 4.706-6.839z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <div class="market-modal" id="marketModal" aria-hidden="true">
+    <div class="market-modal__overlay" data-modal-close></div>
+    <div
+      class="market-modal__dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="marketModalTitle"
+    >
+      <button class="market-modal__close" id="marketModalClose" type="button" aria-label="Close popup">
+        &times;
+      </button>
+      <div class="market-modal__body">
+        <img id="marketModalImage" src="" alt="" loading="lazy">
+        <div class="market-modal__content">
+          <h3 id="marketModalTitle"></h3>
+          <p id="marketModalDescription"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="mango-footer" id="footer">
+    <div class="footer-glow"></div>
+    <div class="container footer-inner">
+      <section class="footer-brand">
+        <a href="#home" class="footer-logo" aria-label="Mangoastic home">Mangoastic</a>
+        <p class="footer-description">
+          Delivering export-quality mangoes with unmatched freshness, global compliance, and premium packaging for international buyers.
+        </p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input id="newsletterEmail" type="email" placeholder="Enter your email for export updates" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletterFeedback" aria-live="polite"></p>
+      </section>
+
+      <nav class="footer-links" aria-label="Footer links">
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Export Services</a></li>
+          <li><a href="#products">Premium Mangoes</a></li>
+          <li><a href="#about">Certifications</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#contact">Wholesale Orders</a></li>
+          <li><a href="#target-market">Global Markets</a></li>
+        </ul>
+      </nav>
+
+      <section class="footer-social">
+        <h2>Connect With Us</h2>
+        <div class="social-grid">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://wa.me/923373333111" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </section>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2025 Mangoastic. All Rights Reserved.</span>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
